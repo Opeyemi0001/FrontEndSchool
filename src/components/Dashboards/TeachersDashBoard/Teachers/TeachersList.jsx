@@ -35,6 +35,7 @@ const TeachersList = ({ setSelectedTeacher }) => {
             <th>Teacher ID</th>
             <th>Full Name</th>
             <th>Classroom</th>
+            <th>Gender</th>
           </tr>
         </thead>
         <tbody>
@@ -48,6 +49,7 @@ const TeachersList = ({ setSelectedTeacher }) => {
               <td>{teacher.employeeID}</td>
               <td>{teacher.fullname}</td>
               <td>{teacher.classroom ? teacher.classroom.name : "N/A"}</td>
+              <td>{teacher.gender}</td>
             </tr>
           ))}
         </tbody>
